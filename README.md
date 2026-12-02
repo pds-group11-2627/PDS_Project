@@ -14,14 +14,11 @@ We use a dataset of the 500 most streamed artists to see who they are, where the
 
 The final version is [Group11_PDS_2627.ipynb](Group11_PDS_2627.ipynb). The plan is in [docs](docs/Team_Plan.pdf).
 
-```mermaid
-graph LR
-  R[data/raw] --> A[A cleaning] --> K[data/clean]
-  K --> B[B analysis] --> F[Final notebook]
-  K --> C[C maps] --> F
-  K --> E[D action] --> F
-  A --> F
-```
+## How we work
+
+![Branches](docs/branches.svg)
+
+Each of us works on our own branch. Every dot is a commit, and a branch goes back to main through a pull request.
 
 ## How to run it
 
