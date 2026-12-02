@@ -1,6 +1,7 @@
 # What makes a music artist successful?
 
 Group project for Programming for Data Science 2026/27, Group 11.
+Repository: https://github.com/pds-group11-2627/PDS_Project
 
 We use a dataset of the 500 most streamed artists to see who they are, where they come from and what they have in common.
 
