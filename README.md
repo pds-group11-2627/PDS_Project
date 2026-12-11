@@ -7,10 +7,10 @@ We use a dataset of the 500 most streamed artists to see who they are, where the
 
 | Part | What it does | Notebook | Who |
 |---|---|---|---|
-| A | Cleaning, Q1–Q3 | [A_cleaning](notebooks/A_cleaning.ipynb) | |
-| B | Q4–Q5 | [B_analysis](notebooks/B_analysis.ipynb) | |
-| C | Wikipedia scraping and maps | [C_maps](notebooks/C_maps.ipynb) | |
-| D | Data Science in Action | [D_action](notebooks/D_action.ipynb) | |
+| A | Cleaning, Q1–Q3 | [A_cleaning](notebooks/A_cleaning.ipynb) | Mozhdeh Marvi |
+| B | Q4–Q5 | [B_analysis](notebooks/B_analysis.ipynb) | Nilofar Razavi |
+| C | Wikipedia scraping and maps | [C_maps](notebooks/C_maps.ipynb) | Pietro |
+| D | Data Science in Action | [D_action](notebooks/D_action.ipynb) | Neda Razavi |
 
 The final version is [Group11_PDS_2627.ipynb](Group11_PDS_2627.ipynb). The plan is in [docs](docs/Team_Plan.pdf).
 
