@@ -5,3 +5,5 @@ plotly
 requests
 beautifulsoup4
 jupyter
+scipy
+scikit-learn
