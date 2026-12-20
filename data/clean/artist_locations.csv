@@ -91,7 +91,7 @@ Artist ID,Wikipedia title,Location,Location type,Place link,lat,lon
 89,,,,,,
 90,Arcángel,"New York City, New York, U.S.",birthplace,https://en.wikipedia.org/wiki/New_York_City,40.7128,-74.0061
 91,Red Hot Chili Peppers,"Los Angeles, California, U.S.",origin,"https://en.wikipedia.org/wiki/Los_Angeles,_California,_U.S.",34.05,-118.25
-92,Camila Cabello,"Cojímar, Habana del Este, Cuba",birthplace,https://en.wikipedia.org/wiki/Cojímar,23.135,-82.394
+92,Camila Cabello,"Cojímar, Cuba",birthplace,https://en.wikipedia.org/wiki/Cojímar,23.135,-82.394
 93,$uicideboy$,"New Orleans, Louisiana, U.S.",origin,"https://en.wikipedia.org/wiki/New_Orleans,_Louisiana",29.9761,-90.0783
 94,OneRepublic,"Colorado Springs, Colorado, U.S.",origin,"https://en.wikipedia.org/wiki/Colorado_Springs,_Colorado",38.85778,-104.60583
 95,Avicii,"Stockholm, Sweden",birthplace,https://en.wikipedia.org/wiki/Stockholm,59.32944,18.06861
@@ -157,7 +157,7 @@ Artist ID,Wikipedia title,Location,Location type,Place link,lat,lon
 155,Black Eyed Peas,"Los Angeles, California",origin,https://en.wikipedia.org/wiki/Los_Angeles,34.05,-118.25
 156,Swae Lee,"Inglewood, California, U.S.",birthplace,"https://en.wikipedia.org/wiki/Inglewood,_California",33.9575,-118.34611
 157,Shreya Ghoshal,"Berhampore, West Bengal, India",birthplace,https://en.wikipedia.org/wiki/Berhampore,24.1,88.25
-158,Duki (rapper),"Almagro, Buenos Aires, Argentina",birthplace,,,
+158,Duki (rapper),"Almagro, Buenos Aires, Argentina",birthplace,https://en.wikipedia.org/wiki/Buenos_Aires,-34.60389,-58.38139
 159,Bizarrap,"Ramos Mejía, Argentina",birthplace,https://en.wikipedia.org/wiki/Ramos_Mejía,-34.65,-58.567
 160,Migos,"Lawrenceville, Georgia, U.S.",origin,"https://en.wikipedia.org/wiki/Lawrenceville,_Georgia",33.95222,-83.99333
 161,The Kid LAROI,"Sydney, New South Wales, Australia",birthplace,https://en.wikipedia.org/wiki/Sydney,-33.86778,151.21
@@ -233,7 +233,7 @@ Artist ID,Wikipedia title,Location,Location type,Place link,lat,lon
 231,Jack Harlow,"Louisville, Kentucky, U.S.",birthplace,"https://en.wikipedia.org/wiki/Louisville,_Kentucky",38.25611,-85.75139
 232,TWICE,"Seoul, South Korea",origin,https://en.wikipedia.org/wiki/Seoul,37.56,126.99
 233,Ñengo Flow,"Río Piedras, Puerto Rico",birthplace,"https://en.wikipedia.org/wiki/Río_Piedras,_Puerto_Rico",18.39556,-66.04583
-234,Ava Max,"Milwaukee, Wisconsin, US",birthplace,https://en.wikipedia.org/wiki/Milwaukee,43.05,-87.95
+234,Ava Max,"Milwaukee, Wisconsin, US",birthplace,"https://en.wikipedia.org/wiki/Milwaukee,_Wisconsin",43.05,-87.95
 235,ZAYN (singer),"Bradford, West Yorkshire, England",birthplace,https://en.wikipedia.org/wiki/Bradford,53.79444,-1.75194
 236,Michael Bublé,"Burnaby, British Columbia, Canada",birthplace,https://en.wikipedia.org/wiki/Burnaby,49.267,-122.967
 237,Macklemore,"Seattle, Washington, U.S.",birthplace,https://en.wikipedia.org/wiki/Seattle,47.60389,-122.33
@@ -255,7 +255,7 @@ Artist ID,Wikipedia title,Location,Location type,Place link,lat,lon
 253,Meghan Trainor,"Nantucket, Massachusetts, U.S.",birthplace,https://en.wikipedia.org/wiki/Nantucket,41.28278,-70.09944
 254,Lil Tecca,"New York City, U.S.",birthplace,https://en.wikipedia.org/wiki/New_York_City,40.7128,-74.0061
 255,Lorde,"Takapuna, Auckland, New Zealand",birthplace,https://en.wikipedia.org/wiki/Takapuna,-36.787,174.772
-256,,,,,,
+256,MC Ryan SP,"São Paulo, Brazil",birthplace,https://en.wikipedia.org/wiki/São_Paulo,-23.55,-46.633
 257,Chris Stapleton,"Lexington, Kentucky, U.S.",birthplace,"https://en.wikipedia.org/wiki/Lexington,_Kentucky",38.04639,-84.49694
 258,French Montana,"Casablanca, Morocco",birthplace,https://en.wikipedia.org/wiki/Casablanca,33.533,-7.583
 259,Melanie Martinez,"New York City, U.S.",birthplace,https://en.wikipedia.org/wiki/New_York_City,40.7128,-74.0061
@@ -276,7 +276,7 @@ Artist ID,Wikipedia title,Location,Location type,Place link,lat,lon
 274,Oasis (band),"Manchester, England",origin,https://en.wikipedia.org/wiki/Manchester,53.47944,-2.24528
 275,Christina Aguilera,"New York City, US",birthplace,https://en.wikipedia.org/wiki/New_York_City,40.7128,-74.0061
 276,Slipknot (band),"Des Moines, Iowa, U.S.",origin,"https://en.wikipedia.org/wiki/Des_Moines,_Iowa",41.59083,-93.62083
-277,,,,,,
+277,Irshad Kamil,"Malerkotla, Punjab, India",birthplace,https://en.wikipedia.org/wiki/Malerkotla,30.5167,75.8833
 278,Little Mix,"London, England",origin,"https://en.wikipedia.org/wiki/London,_England",51.50722,-0.1275
 279,Beéle,"Barranquilla, Atlántico, Colombia",birthplace,https://en.wikipedia.org/wiki/Barranquilla,10.98333,-74.80194
 280,The Notorious B.I.G.,"New York City, U.S.",birthplace,"https://en.wikipedia.org/wiki/New_York_City,_U.S.",40.7128,-74.0061
@@ -312,14 +312,14 @@ Artist ID,Wikipedia title,Location,Location type,Place link,lat,lon
 310,My Chemical Romance,"New Jersey, U.S.",origin,https://en.wikipedia.org/wiki/New_Jersey,40.0,-74.5
 311,Alessia Cara,"Mississauga, Ontario, Canada",birthplace,https://en.wikipedia.org/wiki/Mississauga,43.6,-79.65
 312,Vishal-Shekhar,"Mumbai, Maharashtra, India",origin,https://en.wikipedia.org/wiki/Mumbai,19.07611,72.8775
-313,,,,,,
+313,Paulo Londra,"Córdoba, Argentina",birthplace,"https://en.wikipedia.org/wiki/Córdoba,_Argentina",-31.417,-64.183
 314,,,,,,
 315,Yeat,"Irvine, California, U.S.",birthplace,"https://en.wikipedia.org/wiki/Irvine,_California",33.66944,-117.82306
 316,Matheus & Kauan,"Itapuranga, Goiás",origin,https://en.wikipedia.org/wiki/Itapuranga,-15.56194,-49.94889
 317,Alok (DJ),"Goiânia, Goiás, Brazil",birthplace,https://en.wikipedia.org/wiki/Goiânia,-16.667,-49.25
 318,Bring Me The Horizon,"Sheffield, South Yorkshire, England",origin,https://en.wikipedia.org/wiki/Sheffield,53.38083,-1.47028
 319,Central Cee,"Notting Hill, London, England",birthplace,https://en.wikipedia.org/wiki/Notting_Hill,51.5096,-0.2043
-320,,,,,,
+320,League of Legends,,,,,
 321,Mac DeMarco,"Duncan, British Columbia, Canada",birthplace,"https://en.wikipedia.org/wiki/Duncan,_British_Columbia",48.7786,-123.7081
 322,Benson Boone,"Monroe, Washington, U.S.",birthplace,"https://en.wikipedia.org/wiki/Monroe,_Washington",47.85778,-121.98833
 323,Dalex,"Philadelphia, Pennsylvania, U.S.",birthplace,https://en.wikipedia.org/wiki/Philadelphia,39.9528,-75.1636
